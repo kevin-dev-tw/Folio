@@ -2,5 +2,5 @@
   "buildCommand": "echo static site, no build needed",
   "outputDirectory": "landing",
   "cleanUrls": true,
-  "rewrites": [{ "source": "/", "destination": "/privacy.html" }]
+  "rewrites": [{ "source": "/privacy", "destination": "/index.html" }]
 }
