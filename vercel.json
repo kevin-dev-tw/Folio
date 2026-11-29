@@ -1,0 +1,6 @@
+{
+  "buildCommand": "echo static site, no build needed",
+  "outputDirectory": "landing",
+  "cleanUrls": true,
+  "rewrites": [{ "source": "/", "destination": "/privacy.html" }]
+}

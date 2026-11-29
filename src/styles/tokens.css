@@ -1,0 +1,57 @@
+:root {
+  /* 紙・墨・朱 — Japanese editorial palette */
+  --paper: #f4f0e4;
+  --paper-raised: #faf6ea;
+  --paper-sunk: #ece7d8;
+  --ink: #29271f;
+  --ink-soft: #5c594d;
+  --ink-faint: #8f8a79;
+  --accent: #b8432f;
+  --accent-deep: #9c3524;
+  --accent-wash: #f0ddd4;
+  --line: #d9d3c1;
+  --line-strong: #b5ae99;
+  --focus-ring: #b8432f;
+  --danger: #a33327;
+  --backdrop: rgba(41, 39, 31, 0.42);
+  --bg-veil: rgba(244, 240, 228, 0.78);
+
+  --font-display: 'Shippori Mincho', 'Noto Serif TC', 'Yu Mincho', 'PMingLiU', serif;
+  --font-body: 'Noto Serif TC', 'Shippori Mincho', 'Yu Mincho', 'PMingLiU', serif;
+
+  --step--1: 0.8125rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.5625rem;
+  --step-3: 1.953125rem;
+  --step-clock: clamp(4.5rem, 12vw, 8rem);
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-s: 0.75rem;
+  --space-m: 1rem;
+  --space-l: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+
+  --measure: 68rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme='dark'] {
+  --paper: #1d1b16;
+  --paper-raised: #27251e;
+  --paper-sunk: #161410;
+  --ink: #e9e3d1;
+  --ink-soft: #b7b09c;
+  --ink-faint: #7d7767;
+  --accent: #d8603f;
+  --accent-deep: #e2765a;
+  --accent-wash: #3a2c22;
+  --line: #3a372c;
+  --line-strong: #55503f;
+  --focus-ring: #d8603f;
+  --danger: #d8603f;
+  --backdrop: rgba(0, 0, 0, 0.55);
+  --bg-veil: rgba(29, 27, 22, 0.82);
+}
